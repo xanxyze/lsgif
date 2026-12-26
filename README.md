@@ -8,6 +8,7 @@ get gifs on your lock screen with this .deb theme
 - a jailbroken device on ios 6
 - winterboard
 - ifile
+- a gif matching your device resolution
 
 ### install
 
