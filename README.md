@@ -29,7 +29,7 @@ there’s no image picker in settings (yet...actually there might not ever be), 
 
 ### regarding support
 
-because this tweak relies on winterboard, which allows html wallpaper mods on ios 2-7 – ios 6 may not be the only version this works on. obvioisly, ios 8+ is not supported.
+because this tweak relies on winterboard, which allows html wallpaper mods on ios 2-6 – ios 6 may not be the only version this works on. obvioisly, ios 7+ is not supported.
 
 <p align="center">
   <sub>© 2026 amin. all rights reserved.</sub>
