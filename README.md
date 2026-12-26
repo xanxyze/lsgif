@@ -31,8 +31,6 @@ there’s no image picker in settings (yet...actually there might not ever be), 
 
 because this tweak relies on winterboard, which allows html wallpaper mods on ios 2-7 – ios 6 may not be the only version this works on. obvioisly, ios 8+ is not supported.
 
-[![back to @xanxyze](https://img.shields.io/badge/back_to_@xanxyze-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=github&logoColor=white)](https://xanxyze.github.io/)
-
 <p align="center">
   <sub>© 2026 amin. all rights reserved.</sub>
 </p>
