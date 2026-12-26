@@ -1,5 +1,5 @@
 ### lsgif for ios 6
-get gifs on your lock screen with this .deb tweak
+get gifs on your lock screen with this .deb theme
 
 [![get lsgif](https://img.shields.io/badge/get_lsgif-FFB6C1?style=for-the-badge&labelColor=FF1493&logo=apple&logoColor=white)](https://github.com/xanxyze/lsgif/releases)
 
