@@ -14,7 +14,7 @@ get gifs on your lock screen with this .deb theme
 
 1. tap the install button to download the .deb. ios 6 safari can’t save it on its own, so use [yozora](https://github.com/sqmrak/yozora), or transfer it from a computer.
 2. open the .deb in ifile and tap **installer**.
-3. turn on the theme in settings > winterboard, then respring.
+3. turn on the theme in `Settings > Winterboard`, then respring.
 
 ### use your own gif
 
@@ -26,12 +26,16 @@ a placeholder gif is included. to swap it:
 
 ### good to know
 
-there’s no image picker in settings (yet...actually there might not ever be), so gifs are swapped with ifile. updating the package won’t overwrite a gif you’ve already added. 
+there’s no image picker in settings (yet...actually there might not ever be), so gifs are swapped with ifile. updating or reinstalling this theme will overwrite your gif, so keep a copy.
+
+### open source
+
+the `lsgif.theme` folder is open source. feel free to look through it, change it and make it your own.
 
 ### regarding support
 
-because this tweak relies on winterboard, which allows html wallpaper mods on ios 2-6 – ios 6 may not be the only version this works on. obvioisly, ios 7+ is not supported.
+because winterboard allows html wallpaper mods on ios 2-6 – ios 6 may not be the only version this works on. obviously, ios 7+ is not supported. this theme should work on all devices that can run ios 6 — with adaptations for rotation on ipads.
 
 <p align="center">
-  <sub>© 2026 amin. all rights reserved.</sub>
+  <sub>© 2026 amin</sub>
 </p>
