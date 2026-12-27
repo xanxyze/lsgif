@@ -13,7 +13,7 @@ get gifs on your lock screen with this .deb theme
 ### install
 
 1. download the .deb: visit [xanxyze.github.io](https://xanxyze.github.io), find lsgif, and tap <b><u><i>download latest</b></u></i>, then tap `Open in > Open in iFile`.
-2. tap the .deb in ifile then tap **installer**.
+2. tap the .deb in ifile, then tap **installer**.
 3. turn on the theme in `Settings > Winterboard`, then respring.
 
 ### use your own gif
