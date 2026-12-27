@@ -20,8 +20,8 @@ get gifs on your lock screen with this .deb theme
 
 a placeholder gif is included. to swap it:
 
-1. in ifile, go to `/Library/Themes/LSGif.theme/`
-2. replace `source.gif` with your gif, keeping the same name
+1. in ifile, go to `/Library/Themes/lsgif.theme/`
+2. replace `source.gif` with your own gif, keeping the same name
 3. respring
 
 ### good to know
