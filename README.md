@@ -30,7 +30,7 @@ there’s no image picker in settings (yet...actually there might not ever be), 
 
 ### open source
 
-the `lsgif.theme` folder is open source. feel free to look through it, change it and make it your own.
+the [`lsgif.theme`](https://github.com/xanxyze/lsgif/tree/main/lsgif.theme) folder is open source. feel free to look through it, change it and make it your own.
 
 ### regarding support
 
