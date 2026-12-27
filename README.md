@@ -12,7 +12,7 @@ get gifs on your lock screen with this .deb theme
 
 ### install
 
-1. tap the install button to download the .deb. ios 6 safari can’t save it on its own, so use [yozora](https://github.com/sqmrak/yozora), or transfer it from a computer.
+1. download the .deb: visit [xanxyze.github.io](https://xanxyze.github.io), find lsgif, and tap <b><u><i>download latest</b></u></i>, then tap `Open in > Open in iFile`.
 2. open the .deb in ifile and tap **installer**.
 3. turn on the theme in `Settings > Winterboard`, then respring.
 
