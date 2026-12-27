@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
@@ -13,33 +13,18 @@ html, body { overflow: hidden; background: transparent; }
 <script>
 var i = document.getElementById("i");
 var lw = 0, lh = 0;
-var sizes = [
-  [320, 480],
-  [320, 568],
-  [768, 1024]
-];
-function screenSize() {
-  var a = Math.min(screen.width, screen.height);
-  var b = Math.max(screen.width, screen.height);
-  for (var n = 0; n < sizes.length; n++) {
-    if (sizes[n][0] === a && sizes[n][1] === b) return sizes[n];
-  }
-  return null;
-}
 function f() {
   var w = window.innerWidth, h = window.innerHeight;
-  var d = screenSize();
-  if (d) {
-    var land = window.orientation === 90 || window.orientation === -90 ||
-      (window.orientation === undefined && w > h);
-    w = land ? d[1] : d[0];
-    h = land ? d[0] : d[1];
-  }
   if (w === lw && h === lh) return;
   lw = w;
   lh = h;
-  var s = Math.max(w / 1024, h / 768);
-  var iw = Math.round(1024 * s), ih = Math.round(768 * s);
+  var gw = 1024, gh = 768;
+  if (w === 320) {
+    gw = 320;
+    gh = h > 480 ? 568 : 480;
+  }
+  var s = Math.max(w / gw, h / gh);
+  var iw = Math.round(gw * s), ih = Math.round(gh * s);
   i.style.width = iw + "px";
   i.style.height = ih + "px";
   i.style.left = Math.round((w - iw) / 2) + "px";
