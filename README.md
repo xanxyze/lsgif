@@ -1,4 +1,4 @@
-### lsgif for ios 6
+## lsgif for ios 6
 get gifs on your lock screen with this .deb theme
 
 [***download latest***](https://github.com/xanxyze/lsgif/releases/latest/download/lsgif.deb)
